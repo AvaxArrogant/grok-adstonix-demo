@@ -1,0 +1,1 @@
+{"description":"Tiny Grok API demo for Adstonix — generate homepage copy for a local service business","license":"MIT","main":"src/generate.js","name":"grok-adstonix-demo","scripts":{"start":"node src/generate.js --business \"HVAC\" --city \"Richmond, VA\" --service \"emergency AC repair\""},"type":"module","version":"1.0.0"}
